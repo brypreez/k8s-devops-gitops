@@ -22,7 +22,7 @@ This cluster is architected for physical fault tolerance, utilizing a 3-node HA 
 | **Orchestration** | Kubernetes | v1.32+ (High-Availability Control Plane) |
 | **Storage** | **Longhorn** | Distributed block storage with cross-node replication |
 | **Networking** | **MetalLB** | Layer 2 LoadBalancer for local IP orchestration |
-| **GitOps** | **ArgoCD** | App-of-Apps pattern for declarative state management |
+| **GitOps** | **ArgoCD** | App-of-Apps pattern for declarative state managemen |
 
 ---
 
