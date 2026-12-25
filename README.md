@@ -78,7 +78,7 @@ I utilize a cross-platform workflow to manage the cluster from anywhere, ensurin
 ### 🌐 Infrastructure Ecosystem
 This repository is part of a wider private cloud architecture. Cross-project dependencies and global configurations are managed across the following repositories:
 
-| Repository | Focus | Connection to this La | 
+| Repository | Focus | Connection to this Lab | 
 | :--- | :--- | :--- |
 | **[homelab](https://github.com/brypreez/homelab)** | **Primary Portfolio** | The "Production" environment and source of truth for global Ansible/Terraform modules. |
 | **[Security-Sentinel](https://github.com/brypreez/Security-Sentinel)** | **Blue Team / SIEM** | Orchestrates the Wazuh/XDR agents that monitor this cluster's control plane. |
